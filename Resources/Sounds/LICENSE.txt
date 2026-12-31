@@ -1,0 +1,129 @@
+KeyboardSound 内置音源资产
+============================
+
+mechanical/、deep/、laptop/、typewriter/、classic/、tactile/ 下（包括各音源库的
+release/ 子文件夹）的 WAV 文件，是 CC0 1.0（公有领域贡献）真实键盘/打字机音源采样的
+编辑衍生片段。未使用振荡器或噪声合成素材。抬键（release）音源采样来自原始音源；
+若某个键盘没有录制某键型的抬起声，则由该键盘的通用抬起音源采样适配一个近似版本，
+并在 docs/release_manifest.json 中标记。
+
+mechanical/（预设 builtin:blue，“樱桃茶轴 · 温润”）使用完整的 Keyslam
+“mx-brown” 包（CC0 1.0）：
+
+    https://keyslam.com/sounds/mx-brown/
+    原始音源采样：majod - “Mechanical Keyboard Cherry MX Brown”，
+    Freesound 400167，CC0 1.0
+    https://freesound.org/s/400167/
+    Keyslam 将单个 48 kHz FLAC 切成按力度分组的音源采样片段。
+
+    按下：24 个 alpha 音源采样 → letter 池；14 个宽键音源采样 → 共享宽键池
+    （Space 使用该池；Enter/Backspace 因该包没有独立音源采样而回退到该池）。
+    全部 14 个宽键音源采样都会使用，不再按 soft/medium/hard/slam 分组。
+    修饰键回退到 letter 池。
+    抬起：4 个 Keyslam 通用抬起音源采样 → letter 抬起池。Space/Enter/Backspace
+    的抬起各自由最长的通用抬起音源采样做一次适配（变调/低架 EQ，见下文）；
+    它们是近似版本，不是那些物理键的独立音源采样。
+
+deep/（预设 builtin:red，“K10 机械键盘 · 深润”）使用 Cap 的 K10 按下片段：
+    Sadiquecat - “Keychron k10 A to + individual keys”（Freesound 789628）和
+    “Keychron k10 space_bar”（Freesound 789630），CC0 1.0，经 Cap 项目的
+    input-sounds 资源包（commit 1b89588d682b88610aa8cc0055f41ca6ce0f2f41）获取。
+    Cap 的 K10 片段没有抬键片段。因此抬起池使用 Keyslam “keychron” 完整包中
+    的 6 个通用抬起音源采样，音源作者为 uncouthtangents - “Keyboard Typing 80 WPM”
+    （Freesound 721247，CC0 1.0），来自不同的 Keychron 键盘/音源采样环境。
+    这已明确注明为近似版本。Space/Enter/Backspace 的抬起由最长的通用抬起
+    音源采样按上文方式适配。
+
+laptop/（预设 builtin:laptop，“苹果笔记本 · 轻敲”）与 typewriter/
+（预设 builtin:typewriter，“复古打字机 · 敲击”）使用 Cap 提供的真实按下和
+真实抬起片段：
+    laptop      khenshom - “Computer keyboard typing and keystrokes -
+                Apple MacBook Pro 2018”，Freesound 565645，CC0 1.0
+    typewriter  Nox_Sound - “Foley_Object_Typewriter_Keys_&_Return_Mono_NTG4.wav”，
+                Freesound 550340，CC0 1.0
+    Cap 的编辑器素材将这些音源采样切分为按下和抬起片段。KeyboardSound 使用
+    Cap 的偏移表（按下使用 samples.json；抬起使用
+    third_party/cap-input-sounds/releases.json），保留 Cap 提供的真实各键型
+    抬起音源采样。
+
+classic/（预设 builtin:classic，“经典办公 · 利落”）使用 Clatterbox “classic”
+包中的 16 个单键 WAV：
+
+    https://github.com/zordhalo/clatterbox
+    src-tauri/resources/packs/classic/
+    原始来源：unicaegames - “Keyboard Soundpack 1 - Typing and Single
+    Keystrokes”（OpenGameArt，CC0 1.0）
+    https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes
+    来源说明称使用的是 Cherry KC 1000、Shure SM7B 录制，并用 iZotope Neutron 2
+    后期处理。每个 250 ms WAV 包含一次按下瞬态和一次抬起瞬态；经典导入在
+    测得的波谷处切分文件。前半段进入 letter 按下池，后半段进入 letter 抬起池。
+    该包没有宽键音源采样，所以宽键按下/抬起都回退到 letter 池；例外是
+    Space/Enter/Backspace 的抬起由最长的真实抬起半段按下文方式适配。
+    这 16 个单键音源采样是通用音源采样，并非所有这些物理键各自的音源采样。
+
+tactile/（预设 builtin:tactile，“触感键盘 · 厚实”）使用 Clatterbox “tactile”
+包中的 12 个单键 MP3、1 个 Enter MP3 和 1 个 Backspace MP3（均为 CC0）：
+
+    https://github.com/zordhalo/clatterbox
+    src-tauri/resources/packs/tactile/
+    StavSounds：Freesound 766628-766635 与 766637-766640
+    Enter：alpinemesh，Freesound 627647
+    Backspace：yottasounds，Freesound 380141
+    抬起：Foxfire-，Freesound 570755（Clatterbox up-01.mp3）
+    源包是不同键盘/麦克风的混合集合，没有真实的 Space 或修饰键按下/抬起
+    音源采样；这些键的按下/抬起回退到 letter 池；例外是 Space/Enter/Backspace
+    的抬起由唯一的真实通用抬起音源采样按下文方式适配。
+
+宽键抬起近似：在 mechanical/deep/classic/tactile 中，Space、Enter、Backspace
+的抬起各来自一个真实通用抬起音源采样（取最长可用者），并做很小的变调与低架 EQ
+以体现重量差异：
+    Space      −1.0% 音高，+2.5 dB 低架 @ 190 Hz
+    Enter      −0.6% 音高，+1.5 dB 低架 @ 200 Hz
+    Backspace  −1.5% 音高，+3.0 dB 低架 @ 180 Hz
+这些是近似版本，不是各宽键分别录制的抬起声。
+laptop 与 typewriter 使用 Cap 的真实宽键抬起音源采样。
+
+按下导入阶段母带（最终处理之前）：每个真实基础音源采样写入一份原始音高版本，
+并为部分基础音源采样各添加一个 +0.25% 变速变体；对有真实样本的 Space/Enter/
+Backspace 池加低架 EQ（+3.0…+4.5 dB；180–230 Hz）和 +1.5 dB RMS 目标。
+音源采样会去直流、淡入淡出、用预读限幅器做峰值/RMS 母带（不使用电子合成，
+不做波形塑形失真）、再次去直流、边缘淡入淡出，并编码为 48 kHz / 16-bit /
+单声道 PCM WAV，峰值不超过 0.98。Clatterbox 音源采样起音前的静音已裁掉
+（保留约 1 ms pre-roll）。Classic 的按下/抬起切分在此处理之前完成。
+
+抬起导入阶段母带（最终处理之前）：上述真实抬起片段先经去直流处理；只有上文
+列出的宽键近似版本才接受同样的宽键 EQ 处理；随后淡入淡出（0.5 ms 淡入 /
+最长 6 ms 淡出），做峰值/RMS 母带，标称峰值 0.90（±0.4 dB，上限 0.98），
+RMS 窗口约 −19.5…−15.5 dBFS（宽键允许 +1.5 dB），最后再去直流、边缘淡入
+淡出并编码为 48 kHz / 16-bit / 单声道 PCM WAV。
+
+最终响度处理：完成上述导入阶段处理后，全部 210 个交付 WAV 再由
+tools/normalize_sample_loudness.py 处理一次：去直流、BS.1770 K 加权
+（非门控整段均方）归一化到 −12.0 LUFS、峰值上限 0.98、仅对需要提升的
+安静文件使用预读峰值限幅器，并加 0.5 ms 边缘淡入淡出。因此，上述导入阶段的
+RMS/峰值窗口和宽键 RMS 奖励不代表交付文件的最终相对响度；所有交付文件在
+K 加权响度上相等，但峰值或普通 RMS 不一定相等。不建议对已经母带过的文件
+重复运行最终工具，因为边缘淡入淡出会累积。
+
+样本数量（beta.7 起沿用；最终 1.0.0 共 210 个文件）
+----------------------------------------------------
+按下 WAV：152 = 102 个真实基础音源采样 + 50 个 +0.25% 变体
+    mechanical 38 个基础（24 letter + 14 宽键）+ 19 个变体 = 57
+    deep       15 个基础 + 7 个变体 = 22
+    laptop     12 个基础 + 6 个变体 = 18
+    typewriter  7 个基础 + 3 个变体 = 10
+    classic    16 个基础 + 8 个变体 = 24
+    tactile    14 个基础 + 7 个变体 = 21
+抬起 WAV：58 = 46 个真实抬起音源采样 + 12 个宽键抬起近似
+    mechanical  4 真实 + 3 适配 = 7
+    deep        6 真实（不同 Keychron 键盘，近似） + 3 适配 = 9
+    laptop     12 真实 = 12
+    typewriter  7 真实 = 7
+    classic    16 真实 + 3 适配 = 19
+    tactile     1 真实 + 3 适配 = 4
+总计：152 按下 + 58 抬起 = 210 个 WAV。全部为单声道 48 kHz 16-bit PCM。
+
+CC0 不要求署名。此处和 CREDITS.md 保留署名以记录来源。
+原始作者不为本 Mod 背书。
+
+英文原文（源码仓库）：docs/en/audio-license.md

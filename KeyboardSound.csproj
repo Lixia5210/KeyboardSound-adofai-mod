@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Stable UMM entry point and automatic updater. Keep this assembly small
+         and backward compatible: all normal feature work belongs in Core. -->
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OutputType>Library</OutputType>
+    <AssemblyName>KeyboardSound</AssemblyName>
+    <RootNamespace>KeyboardSound.Bootstrap</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>KeyboardSound updater for A Dance of Fire and Ice</Product>
+    <Description>Stable startup updater and loader for KeyboardSound.</Description>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir Condition="'$(GameDir)' == ''">$(ADOFAI_DIR)</GameDir>
+    <ManagedDir>$(GameDir)\A Dance of Fire and Ice_Data\Managed</ManagedDir>
+    <OutDir>$(MSBuildProjectDirectory)\..\dist\KeyboardSound\</OutDir>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+    <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\Bootstrap\**\*.cs" />
+  </ItemGroup>
+
+  <Target Name="ValidateGameDir" BeforeTargets="CoreCompile"
+          Condition="'$(GameDir)' == '' or !Exists('$(ManagedDir)\UnityModManager\UnityModManager.dll')">
+    <Error Text="GameDir is required. Pass -p:GameDir=&quot;path\to\A Dance of Fire and Ice&quot; (or set ADOFAI_DIR)." />
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="UnityModManager">
+      <HintPath>$(ManagedDir)\UnityModManager\UnityModManager.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(ManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

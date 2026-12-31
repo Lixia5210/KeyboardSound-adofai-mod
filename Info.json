@@ -1,0 +1,13 @@
+{
+  "Id": "KeyboardSound",
+  "DisplayName": "KeyboardSound",
+  "Author": "lixia KeyboardSound",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.33.3",
+  "AssemblyName": "KeyboardSound.dll",
+  "EntryMethod": "KeyboardSound.Bootstrap.Boot.Load",
+  "HomePage": "https://github.com/Lixia5210/KeyboardSound-adofai-mod",
+  "Repository": "https://github.com/Lixia5210/KeyboardSound-adofai-mod",
+  "Requirements": [],
+  "LoadAfter": []
+}

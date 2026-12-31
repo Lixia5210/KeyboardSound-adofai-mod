@@ -1,0 +1,168 @@
+KeyboardSound Proprietary License (All Rights Reserved)
+Copyright (c) 2026 lixia KeyboardSound. All rights reserved.
+
+This repository is source-available proprietary software. It is not an
+open-source project. Your use of the original project materials is governed
+by this License.
+
+1. SCOPE
+
+"Project" means KeyboardSound, including its source code, object code,
+Unity Mod Manager binaries, build and packaging scripts, tests, documentation,
+translations, interface text, audio-editing scripts, original artwork, logos,
+promotional graphics, and other original materials in this repository.
+
+"Original Materials" means the Project materials owned or controlled by the
+copyright holder, excluding Third-Party Materials described in Section 4.
+
+2. LIMITED PERMISSION
+
+Subject to this License, you are granted a limited, revocable, non-exclusive,
+non-transferable, and non-sublicensable permission to:
+
+  (a) download and install an official, unmodified release of the Project for
+      personal, non-commercial use;
+  (b) share a link to the official repository or official release page; and
+  (c) publish non-commercial gameplay videos, streams, or screenshots that
+      show the Project in normal use, provided that you clearly identify
+      KeyboardSound and do not distribute the Project's files or imply
+      sponsorship or endorsement by its author.
+
+No other permission is granted, whether by implication, exhaustion of rights,
+estoppel, or otherwise. All rights not expressly granted are reserved.
+
+3. RESTRICTIONS
+
+Without the copyright holder's prior written permission, you may not:
+
+  (a) copy, reproduce, republish, upload, mirror, redistribute, sublicense,
+      rent, lease, sell, resell, or otherwise make the Project or any
+      Original Materials available to any third party;
+  (b) modify, adapt, translate, alter, create derivative works from, or
+      incorporate the Project or any Original Materials into another work;
+  (c) extract or reuse the Project's original artwork, logos, interface
+      assets, documentation, source code, or audio-editing material in
+      another product, mod, repository, or service;
+  (d) use the Project or any Original Materials for any commercial purpose,
+      including paid downloads, paid mod packs, paid bundles, paid access,
+      resale, or inclusion in a commercial product or service;
+  (e) remove, hide, or alter any copyright, license, attribution, or
+      proprietary notice in the Project; or
+  (f) use the KeyboardSound name or logo in a way that suggests affiliation,
+      sponsorship, or endorsement where none exists.
+
+For clarity, modifying a copy for private use is not licensed. Nothing in
+this License limits rights that applicable law expressly grants and cannot
+be excluded by contract.
+
+4. THIRD-PARTY AND CC0 MATERIALS
+
+Third-party materials are not claimed as original Project materials and remain
+governed by their own notices. In particular, the built-in WAV assets under
+Resources/Sounds are edited excerpts or derivatives of audio published under
+CC0 1.0. Their applicable terms and attribution are recorded in
+Resources/Sounds/LICENSE.txt and Resources/Sounds/CREDITS.md. Nothing in this
+License purports to revoke, restrict, or supersede rights already granted
+under CC0 1.0 or under any other third-party license.
+
+5. TERM AND TERMINATION
+
+This License remains in effect until terminated. Any breach terminates the
+limited permission granted in Section 2 immediately. On termination, you
+must stop using the Project and delete all copies of the Original Materials
+in your possession or control. Sections 3, 4, 5, 6, and 7 survive termination.
+
+6. NO WARRANTY
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE COPYRIGHT HOLDER IS
+NOT LIABLE FOR ANY LOSS, DAMAGE, LOST DATA, OR OTHER CLAIM ARISING FROM THE
+PROJECT OR YOUR USE OF IT.
+
+7. GENERAL
+
+No failure to enforce a provision waives it. If any provision is held
+unenforceable, the remaining provisions remain in effect. Any permission to
+deviate from this License must be in writing from the copyright holder and
+identify the permitted use.
+
+---
+
+KeyboardSound 专有许可（保留所有权利 / All Rights Reserved）
+版权所有 (c) 2026 lixia KeyboardSound。保留所有权利。
+
+本仓库是“源码可见”的专有项目，不是开源项目。原创项目内容的使用受本许
+可约束。
+
+1. 范围
+
+“项目”指 KeyboardSound，包括源代码、目标代码、Unity Mod Manager 二进
+制文件、构建与打包脚本、测试、文档、翻译、界面文字、音频处理脚本、原
+创美术、标志、宣传图文以及本仓库中的其他原创内容。
+
+“原创材料”指由版权持有人拥有或控制的上述项目内容，但不包括第 4 条所
+述的第三方材料。
+
+2. 有限许可
+
+在遵守本许可的前提下，你获得有限、可撤销、非独占、不可转让且不可再
+许可的授权，仅可：
+
+  (a) 为个人非商业用途下载并安装项目官方发布的未修改版本；
+  (b) 分享项目官方仓库或官方发布页面的链接；
+  (c) 发布展示项目正常使用方式的非商业游戏视频、直播或截图，但须清楚
+      标明 KeyboardSound，不得分发项目文件，也不得暗示获得作者赞助或
+      背书。
+
+本许可不授予其他任何权利。凡未明确授予的权利均由版权持有人保留。
+
+3. 限制
+
+未经版权持有人事先书面许可，不得：
+
+  (a) 复制、重制、再次发布、上传、镜像、再分发、再许可、出租、出售或
+      以其他方式向第三方提供项目或其中任何原创材料；
+
+  (b) 修改、改编、翻译、变更、制作衍生作品，或将项目及原创材料并入其
+      他作品；
+
+  (c) 将项目的原创美术、标志、界面素材、文档、源代码或音频处理材料
+      提取或复用于其他产品、Mod、仓库或服务；
+
+  (d) 将项目或原创材料用于任何商业目的，包括付费下载、付费 Mod 包、
+      付费捆绑、付费访问、转售或纳入商业产品或服务；
+
+  (e) 移除、隐藏或更改项目中的版权、许可、署名或专有权利声明；
+
+  (f) 以暗示存在实际不存在的隶属、赞助或背书的方式使用 KeyboardSound
+      名称或标志。
+
+明确而言，本许可不允许对副本进行修改，即使是私下修改。适用法律明确赋
+予且不能通过合同排除的权利，不受本许可限制。
+
+4. 第三方及 CC0 材料
+
+第三方材料不属于原创材料，仍受其各自声明约束。特别是
+Resources/Sounds 下的内置 WAV 是依据 CC0 1.0 发布的音频的编辑片段或衍
+生文件，其适用条款与署名记录在 Resources/Sounds/LICENSE.txt 和
+Resources/Sounds/CREDITS.md 中。本许可不试图撤销、限制或取代 CC0 1.0
+或其他第三方许可已经授予的权利。
+
+5. 期限与终止
+
+本许可持续有效，直至终止。任何违反本许可的行为都会立即终止第 2 条授
+予的有限许可。终止后，你应停止使用项目并删除所持有或控制的全部原创材
+料副本。第 3 至 7 条在终止后继续有效。
+
+6. 无保证
+
+项目按“现状”提供，不附带任何明示或默示的保证，包括对适销性、特定用
+途适用性、权属及不侵权的保证。版权持有人不对因项目或使用项目产生的任
+何损失、损害、数据丢失或其他索赔承担责任。
+
+7. 一般条款
+
+未执行某一条款不构成对该条款的放弃。任何条款被认定不可执行，不影响其
+余条款的效力。对本许可的任何例外授权均须由版权持有人以书面形式作出，
+并说明获准的具体用途。

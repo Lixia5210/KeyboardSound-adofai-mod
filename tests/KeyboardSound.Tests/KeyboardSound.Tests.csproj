@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\..\src\AudioBudget.cs" Link="Core\AudioBudget.cs" />
+    <Compile Include="..\..\src\AlternatingKeyJitter.cs" Link="Core\AlternatingKeyJitter.cs" />
+    <Compile Include="..\..\src\RepeatedKeyJitter.cs" Link="Core\RepeatedKeyJitter.cs" />
+    <Compile Include="..\..\src\KpsForceModel.cs" Link="Core\KpsForceModel.cs" />
+    <Compile Include="..\..\src\Localization.cs" Link="Core\Localization.cs" />
+    <Compile Include="..\..\src\SampleVariationSelector.cs" Link="Core\SampleVariationSelector.cs" />
+    <Compile Include="..\..\src\WavDecoder.cs" Link="Core\WavDecoder.cs" />
+    <Compile Include="..\..\src\Bootstrap\UpdateVersion.cs" Link="Bootstrap\UpdateVersion.cs" />
+    <Compile Include="..\..\src\Bootstrap\UpdateTransport.cs" Link="Bootstrap\UpdateTransport.cs" />
+    <Compile Include="..\..\src\Bootstrap\SimpleJson.cs" Link="Bootstrap\SimpleJson.cs" />
+    <Compile Include="..\..\src\Bootstrap\ReleaseManifest.cs" Link="Bootstrap\ReleaseManifest.cs" />
+    <Compile Include="..\..\src\Bootstrap\Sha256Text.cs" Link="Bootstrap\Sha256Text.cs" />
+    <Compile Include="..\..\src\Bootstrap\UpdateStore.cs" Link="Bootstrap\UpdateStore.cs" />
+    <Compile Include="..\..\src\Bootstrap\UpdatePackage.cs" Link="Bootstrap\UpdatePackage.cs" />
+    <Compile Include="..\..\src\Bootstrap\UpdateService.cs" Link="Bootstrap\UpdateService.cs" />
+    <Compile Include="UpdateTests.cs" />
+    <Content Include="..\..\Resources\Sounds\**\*.wav" Link="Resources\Sounds\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

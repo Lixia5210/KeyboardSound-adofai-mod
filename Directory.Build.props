@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Two projects share this directory. Keep their NuGet/obj state separate
+         without changing BaseIntermediateOutputPath after MSBuild has imported it. -->
+    <BaseIntermediateOutputPath>obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

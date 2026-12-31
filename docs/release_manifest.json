@@ -1,0 +1,1121 @@
+{
+  "generated_by": "tools/import_release_samples.py",
+  "sample_rate": 48000,
+  "channels": 1,
+  "bits_per_sample": 16,
+  "leveling": {
+    "nominal_peak": 0.9,
+    "maximum_peak": 0.98,
+    "rms_window_dbfs": [
+      -19.5,
+      -15.5
+    ],
+    "rms_jitter_db": 0.3,
+    "big_key_rms_bonus_db": 1.5,
+    "approach": "release takes are mastered quieter than press takes; look-ahead limiter raises only quiet takes, peaks bounded"
+  },
+  "wide_up_adaptation": {
+    "method": "for space/enter/backspace pools without real category-specific up recordings, one real up take from the same board/pack (longest) is adapted with a small pitch shift and low-shelf EQ",
+    "parameters": {
+      "space": {
+        "pitch_shift_percent": -1.0,
+        "low_shelf_db": 2.5,
+        "low_shelf_hz": 190.0
+      },
+      "enter": {
+        "pitch_shift_percent": -0.6,
+        "low_shelf_db": 1.5,
+        "low_shelf_hz": 200.0
+      },
+      "backspace": {
+        "pitch_shift_percent": -1.5,
+        "low_shelf_db": 3.0,
+        "low_shelf_hz": 180.0
+      }
+    }
+  },
+  "expected_counts": {
+    "mechanical": {
+      "letter": 4,
+      "space": 1,
+      "enter": 1,
+      "backspace": 1,
+      "modifier": 0
+    },
+    "deep": {
+      "letter": 6,
+      "space": 1,
+      "enter": 1,
+      "backspace": 1,
+      "modifier": 0
+    },
+    "laptop": {
+      "letter": 5,
+      "space": 2,
+      "enter": 2,
+      "backspace": 2,
+      "modifier": 1
+    },
+    "typewriter": {
+      "letter": 4,
+      "space": 1,
+      "enter": 1,
+      "backspace": 1,
+      "modifier": 0
+    },
+    "classic": {
+      "letter": 16,
+      "space": 1,
+      "enter": 1,
+      "backspace": 1,
+      "modifier": 0
+    },
+    "tactile": {
+      "letter": 1,
+      "space": 1,
+      "enter": 1,
+      "backspace": 1,
+      "modifier": 0
+    }
+  },
+  "packs": [
+    {
+      "pack": "mechanical",
+      "source": {
+        "type": "real_same_board_generic",
+        "source": "Keyslam mx-brown up takes (real release recordings from the same Cherry MX Brown board)",
+        "recording": "majod - Mechanical Keyboard Cherry MX Brown (Freesound 400167)"
+      },
+      "categories": {
+        "letter": {
+          "count": 4,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 1288,
+              "duration_ms": 26.83,
+              "peak_linear": 0.867645,
+              "rms_dbfs": -12.989,
+              "source_take": "up-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "71e9a1442aae9b86a588ba602e4494470c6886deed7420046b7ffed1fe68ccd8",
+              "peak_dbfs": -1.233,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-02.wav",
+              "frames": 1991,
+              "duration_ms": 41.48,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.679,
+              "source_take": "up-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "d6b66a715f1cb929cb5cc51b42ce6872ac625b82c0f259bf67ec544aa6b12090",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-03.wav",
+              "frames": 3715,
+              "duration_ms": 77.4,
+              "peak_linear": 0.977997,
+              "rms_dbfs": -12.494,
+              "source_take": "up-03",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "26fe249b00b930fbc1b02be898fd27cbfdd01f0cefa57f71b34b773f74b41fa9",
+              "peak_dbfs": -0.193,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-04.wav",
+              "frames": 5832,
+              "duration_ms": 121.5,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.922,
+              "source_take": "up-04",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "3136124f86f3d6854fb15080d42ffc1e93641b55022e7e714a7e21164b2f6b25",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 1,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 5891,
+              "duration_ms": 122.73,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.637,
+              "source_take": "adapted-space-from-up-04",
+              "adapted": true,
+              "pitch_shift_percent": -1.0,
+              "low_shelf_db": 2.5,
+              "sha256": "27684c775f24dd1427ab14a2d2084378219dd77171a01413079018963f03e259",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 5867,
+              "duration_ms": 122.23,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.775,
+              "source_take": "adapted-enter-from-up-04",
+              "adapted": true,
+              "pitch_shift_percent": -0.6,
+              "low_shelf_db": 1.5,
+              "sha256": "5073678783031841a36f7bef607374fd93a4acacda79219059567d9dd169053e",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 1,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 5921,
+              "duration_ms": 123.35,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.565,
+              "source_take": "adapted-backspace-from-up-04",
+              "adapted": true,
+              "pitch_shift_percent": -1.5,
+              "low_shelf_db": 3.0,
+              "sha256": "ba721dab56ba0b2718e10b9ac719a52b82c9f956a31f8489fb872331f58c49a4",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 0,
+          "files": []
+        }
+      },
+      "total_samples": 7
+    },
+    {
+      "pack": "deep",
+      "source": {
+        "type": "approximation_other_keyslam_keychron",
+        "source": "Keyslam keychron up takes; the Keychron K10 source excerpt has no release recordings",
+        "recording": "uncouthtangents - Keyboard Typing 80 WPM (Freesound 721247)"
+      },
+      "categories": {
+        "letter": {
+          "count": 6,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 4328,
+              "duration_ms": 90.17,
+              "peak_linear": 0.978851,
+              "rms_dbfs": -10.998,
+              "source_take": "up-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "fa35b6cc16015035d06bdc6d82363462257938613c267482a108788377d02d75",
+              "peak_dbfs": -0.186,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-02.wav",
+              "frames": 5331,
+              "duration_ms": 111.06,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.992,
+              "source_take": "up-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "2687f3e4f486759e20bf2deac5451cc609418b72f77c8bca6e15978202aadad1",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-03.wav",
+              "frames": 5832,
+              "duration_ms": 121.5,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.293,
+              "source_take": "up-03",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "f059d97dd90405f3c89184ab7ec3d62b574df1ef297ca6b3b2b683721f8dd240",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-04.wav",
+              "frames": 2788,
+              "duration_ms": 58.08,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.239,
+              "source_take": "up-04",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "9334141a1663001e6bab45a34e8c949c4d3b8eb8c811849bb1ff3a526078fa86",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-05.wav",
+              "frames": 2931,
+              "duration_ms": 61.06,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.962,
+              "source_take": "up-05",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "ef6bd5b62526cc22d45baa8d8b343b2c6581658c5f1e7f5d4372af093660c1b7",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-06.wav",
+              "frames": 3435,
+              "duration_ms": 71.56,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.785,
+              "source_take": "up-06",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "b64f5f2c18347e6a038b37257c50b65dc60d0e136bc7f3e021140655cbb3b79e",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 1,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 5891,
+              "duration_ms": 122.73,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.114,
+              "source_take": "adapted-space-from-up-03",
+              "adapted": true,
+              "pitch_shift_percent": -1.0,
+              "low_shelf_db": 2.5,
+              "sha256": "95141e5d4b4b58dacd5255652cac7faf13eec88c1617df26461f68319be74dc8",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 5867,
+              "duration_ms": 122.23,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.179,
+              "source_take": "adapted-enter-from-up-03",
+              "adapted": true,
+              "pitch_shift_percent": -0.6,
+              "low_shelf_db": 1.5,
+              "sha256": "a702f4e985c2bf69082d17e0cc3b6c6af4a87ae09c05049fa1af09d2444f0e28",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 1,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 5921,
+              "duration_ms": 123.35,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.058,
+              "source_take": "adapted-backspace-from-up-03",
+              "adapted": true,
+              "pitch_shift_percent": -1.5,
+              "low_shelf_db": 3.0,
+              "sha256": "6f7cb77dc546b2cfa2de51c1e1d8d06ab6f0cd18bc95a191edf5a8e2c78e61a8",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 0,
+          "files": []
+        }
+      },
+      "total_samples": 9
+    },
+    {
+      "pack": "laptop",
+      "source": {
+        "type": "real_same_recording_per_category",
+        "source": "Cap input-sounds release slices (same khenshom MacBook Pro recording)"
+      },
+      "categories": {
+        "letter": {
+          "count": 5,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 10848,
+              "duration_ms": 226.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.327,
+              "source_take": "up-letter-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "635e628680da129f71a89f66b0c674db8eb873642096c4554f82ee6a43131d62",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-02.wav",
+              "frames": 11472,
+              "duration_ms": 239.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.952,
+              "source_take": "up-letter-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "999ceecea5a5354d643e5ab6011c9cc9a1efd7e66143ecfe5c4243d7dd26cc38",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-03.wav",
+              "frames": 7728,
+              "duration_ms": 161.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.559,
+              "source_take": "up-letter-03",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "4167c8bbcd9d1978a21dc17d6c19ac4e1e2fb4708604d0c0db62a9e0c19b78c9",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-04.wav",
+              "frames": 9648,
+              "duration_ms": 201.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.263,
+              "source_take": "up-letter-04",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "e5f04a84b58ef09af83835b3f80d3313b48db67934c2dc11e47e169eb9c1542b",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-05.wav",
+              "frames": 7152,
+              "duration_ms": 149.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.114,
+              "source_take": "up-letter-05",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "9cfc905c5793454d59e784c2d43305d42f9aa1d6a7864fe514edaf974ff567ed",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 2,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 12720,
+              "duration_ms": 265.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.391,
+              "source_take": "up-space-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "15572c0e06c0a749f583dbfc1c8b7bab9b7d6b7b085f85758b4cfe21112782d1",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "space-02.wav",
+              "frames": 11664,
+              "duration_ms": 243.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.85,
+              "source_take": "up-space-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "f5c9d67d69725fbba45e8d659a7b4eaf8d7da3b42033432e361a86d6d3db9dd0",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 2,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 10224,
+              "duration_ms": 213.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.943,
+              "source_take": "up-enter-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "40c669fb2f1815896faee9b06f55b0f0ca2d58835616674e96311e30d675542c",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "enter-02.wav",
+              "frames": 10176,
+              "duration_ms": 212.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.681,
+              "source_take": "up-enter-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "7b8704ec42379d3a7742781f0698ca40c7bb9762cb9f53e171750cafc3febc4a",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 2,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 7824,
+              "duration_ms": 163.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.204,
+              "source_take": "up-backspace-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "405ac6e5142327c107429184bd11c66eaa3933341c04b9dad7831c6326a94d5e",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "backspace-02.wav",
+              "frames": 10464,
+              "duration_ms": 218.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.373,
+              "source_take": "up-backspace-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "f437e6522d30847969ca47430e855432c6df5a976ac38a0c3a99fa384b6bc8f3",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 1,
+          "files": [
+            {
+              "file": "modifier-01.wav",
+              "frames": 7728,
+              "duration_ms": 161.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.259,
+              "source_take": "up-modifier-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "50c1fced321b42961fc9a026fbee389b525f0512e4c00b9d197d02b81699ea38",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        }
+      },
+      "total_samples": 12
+    },
+    {
+      "pack": "typewriter",
+      "source": {
+        "type": "real_same_recording_per_category",
+        "source": "Cap input-sounds release slices (same Nox_Sound typewriter recording)"
+      },
+      "categories": {
+        "letter": {
+          "count": 4,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 10560,
+              "duration_ms": 220.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.372,
+              "source_take": "up-letter-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "583a51949f6b33cb2e4336fc954bf1fe24628212921351a23070a46063f7ed6d",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-02.wav",
+              "frames": 13920,
+              "duration_ms": 290.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.563,
+              "source_take": "up-letter-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "66701f4d28fc7c53d867ceb5a63aec4f09ab7b2c712f6cc683c8e9bfc9982eab",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-03.wav",
+              "frames": 10896,
+              "duration_ms": 227.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.95,
+              "source_take": "up-letter-03",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "ff43f5c4acd3fa7b0be347d258ea637b7d4ae31f02c72624ff9c8b9be9d10940",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-04.wav",
+              "frames": 12048,
+              "duration_ms": 251.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.922,
+              "source_take": "up-letter-04",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "fd99027d03a11614830b3b4128e8da120c055088926283046b934796ea040c78",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 1,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 18912,
+              "duration_ms": 394.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.949,
+              "source_take": "up-space-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "605ef6d21e51b3328c8950fe57085080850e4826ebe6a5145055f29896886b34",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 26784,
+              "duration_ms": 558.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.558,
+              "source_take": "up-enter-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "e37e9e69ab0971599ade23c2befe0a880778c1f1299dd5bbaa3424c1a11276bf",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 1,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 14208,
+              "duration_ms": 296.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.168,
+              "source_take": "up-backspace-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "fb5bebc4d29d1121640d421deb1d633778735d3961cafc6eb876df15ec13db6e",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 0,
+          "files": []
+        }
+      },
+      "total_samples": 7
+    },
+    {
+      "pack": "classic",
+      "source": {
+        "type": "real_single_key_release_plus_adapted_wide",
+        "source": "release halves of the 16 unicaegames/OpenGameArt single-key files (Clatterbox classic pack)"
+      },
+      "categories": {
+        "letter": {
+          "count": 16,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 6181,
+              "duration_ms": 128.77,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.411,
+              "source_take": "up-down-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "b66022efc5fa928aec60986216253ab3f1525551c435b0f595cd4aa2a1340498",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-02.wav",
+              "frames": 7358,
+              "duration_ms": 153.29,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.967,
+              "source_take": "up-down-02",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "4b969754daf4da67602bcc06b0e133400bba29fa59f0ef164156d31360af52c3",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-03.wav",
+              "frames": 9058,
+              "duration_ms": 188.71,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.544,
+              "source_take": "up-down-03",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "2a2b8d14a8026bcdd0bad3a5b781c1e02168ba3e1f3f95edbe47e2fe09b94322",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-04.wav",
+              "frames": 7440,
+              "duration_ms": 155.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.076,
+              "source_take": "up-down-04",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "e62b1eddf73a99f18ba9bc63ea46a3ec9232e802b8f7398a982f2a44c4e3839f",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-05.wav",
+              "frames": 6788,
+              "duration_ms": 141.42,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.762,
+              "source_take": "up-down-05",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "88c932b3501e2428e4922aec2e54587b6581fe0bf80c019cd7a1e63fc4df4c50",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-06.wav",
+              "frames": 8400,
+              "duration_ms": 175.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.941,
+              "source_take": "up-down-06",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "9e6892b49d1daea67b37a921c108beb303cb380d5c3169a4b7bd334dd6f27447",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-07.wav",
+              "frames": 9360,
+              "duration_ms": 195.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.465,
+              "source_take": "up-down-07",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "0fdf6c0d4040e46014546d1341349b21cd6298a98eae58bbd5ccef205ae10077",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-08.wav",
+              "frames": 6720,
+              "duration_ms": 140.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.704,
+              "source_take": "up-down-08",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "bfe6e09fdc9e325bf4a2534b354189ff90fec4764aaa6d4b6a16dced49eccc73",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-09.wav",
+              "frames": 5520,
+              "duration_ms": 115.0,
+              "peak_linear": 0.976257,
+              "rms_dbfs": -12.269,
+              "source_take": "up-down-09",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "d0016bb353ac4680ffcd869a5e0a992d4707285ef88bdc0e761ffe7232004756",
+              "peak_dbfs": -0.209,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-10.wav",
+              "frames": 5752,
+              "duration_ms": 119.83,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.297,
+              "source_take": "up-down-10",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "381d8d9c76004a00c7df2b2a2eceed0119d27cc12d17834efa953e60fcaa5a0b",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-11.wav",
+              "frames": 6240,
+              "duration_ms": 130.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.352,
+              "source_take": "up-down-11",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "eab8b5cdd1833e6692df58b5192b33b7c39b4ed67d625c5d5d185b9732abf051",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-12.wav",
+              "frames": 6720,
+              "duration_ms": 140.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.406,
+              "source_take": "up-down-12",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "b063ad54e269638435654517017db91655d07e398109e7e30aead82d8a20739a",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-13.wav",
+              "frames": 7200,
+              "duration_ms": 150.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.039,
+              "source_take": "up-down-13",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "e7a837a71300d62d89a3e1e26709414960ac91f7d78be8ebb2ec7a745c5c21fb",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-14.wav",
+              "frames": 8640,
+              "duration_ms": 180.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.29,
+              "source_take": "up-down-14",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "d0527a8f7df4709993ca2d03d9afb7201d1ba9faaa6113cf5ae76a47af3bd67c",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-15.wav",
+              "frames": 6960,
+              "duration_ms": 145.0,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.461,
+              "source_take": "up-down-15",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "d4d425450a3062d4df0668a792fe4bb96836db4f12d1a7c33d4f8513c805c018",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            },
+            {
+              "file": "letter-16.wav",
+              "frames": 3074,
+              "duration_ms": 64.04,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -13.334,
+              "source_take": "up-down-16",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "c0ca173112e240eeef39b8fbf0bf31b278a4dbdd6ab737c0bc640f8f3c403ca7",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 1,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 9455,
+              "duration_ms": 196.98,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.802,
+              "source_take": "adapted-space-from-up-down-07",
+              "adapted": true,
+              "pitch_shift_percent": -1.0,
+              "low_shelf_db": 2.5,
+              "sha256": "c20370b20a4ffe0f62c4cc8066fe415fcd57fb9032b452694773e704298c71f3",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 9416,
+              "duration_ms": 196.17,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -12.037,
+              "source_take": "adapted-enter-from-up-down-07",
+              "adapted": true,
+              "pitch_shift_percent": -0.6,
+              "low_shelf_db": 1.5,
+              "sha256": "4e5e6d9e9398164fd9f7963880393bac8f93641aa9bed65a315bf118824f29b0",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 1,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 9503,
+              "duration_ms": 197.98,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -11.692,
+              "source_take": "adapted-backspace-from-up-down-07",
+              "adapted": true,
+              "pitch_shift_percent": -1.5,
+              "low_shelf_db": 3.0,
+              "sha256": "d325c6dc57ae0d22811a14d88e0f23406ff7723947122230987d562e1d35716b",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 0,
+          "files": []
+        }
+      },
+      "total_samples": 19
+    },
+    {
+      "pack": "tactile",
+      "source": {
+        "type": "real_same_pack_generic_plus_adapted_wide",
+        "source": "Clatterbox tactile up-01 (Foxfire-, Freesound 570755)"
+      },
+      "categories": {
+        "letter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "letter-01.wav",
+              "frames": 9812,
+              "duration_ms": 204.42,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -10.082,
+              "source_take": "up-01",
+              "adapted": false,
+              "pitch_shift_percent": 0.0,
+              "low_shelf_db": 0.0,
+              "sha256": "5a03bf28860c0e6ad1d42f1ab3d408c5abcb338ea2e22db203a709186b4b33fb",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "space": {
+          "count": 1,
+          "files": [
+            {
+              "file": "space-01.wav",
+              "frames": 9911,
+              "duration_ms": 206.48,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.081,
+              "source_take": "adapted-space-from-up-01",
+              "adapted": true,
+              "pitch_shift_percent": -1.0,
+              "low_shelf_db": 2.5,
+              "sha256": "59b3114b409a4d5480e14517cc9e187a86e53dd841021d6b41d5771680e2cbde",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "enter": {
+          "count": 1,
+          "files": [
+            {
+              "file": "enter-01.wav",
+              "frames": 9871,
+              "duration_ms": 205.65,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -9.439,
+              "source_take": "adapted-enter-from-up-01",
+              "adapted": true,
+              "pitch_shift_percent": -0.6,
+              "low_shelf_db": 1.5,
+              "sha256": "ca77a54e0cfaa07acd137076bc00c7e5bb63a6e734b0defe4e204b8b61399261",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "backspace": {
+          "count": 1,
+          "files": [
+            {
+              "file": "backspace-01.wav",
+              "frames": 9961,
+              "duration_ms": 207.52,
+              "peak_linear": 0.97998,
+              "rms_dbfs": -8.848,
+              "source_take": "adapted-backspace-from-up-01",
+              "adapted": true,
+              "pitch_shift_percent": -1.5,
+              "low_shelf_db": 3.0,
+              "sha256": "552245067c817f4ad1aca59efe5f32b25d17a7985c3797137f02b9163c45614c",
+              "peak_dbfs": -0.176,
+              "lufs_kweighted": -12.0
+            }
+          ]
+        },
+        "modifier": {
+          "count": 0,
+          "files": []
+        }
+      },
+      "total_samples": 4
+    }
+  ],
+  "final_loudness_normalization": {
+    "generated_by": "tools/normalize_sample_loudness.py",
+    "target_lufs_kweighted": -12.0,
+    "metric": "BS.1770 K-weighted, ungated full-clip mean square at 48 kHz",
+    "sample_rate": 48000,
+    "peak_ceiling_linear": 0.98,
+    "scope": "all 58 release WAVs",
+    "method": "per-file gain; look-ahead limiter when the target requires a boost at the peak ceiling",
+    "runtime_gain_logic_changed": false,
+    "note": "The importer's EQ, source selection and pitch variants are unchanged; this is a final loudness-only pass. Runtime master/KPS/release/spatial/concurrency gains are unchanged.",
+    "result": {
+      "files": 58,
+      "max_abs_deviation_lu": 0.0,
+      "pre_norm_lufs_min": -21.05,
+      "pre_norm_lufs_max": -14.223,
+      "post_norm_lufs_min": -12.0,
+      "post_norm_lufs_max": -12.0
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "source_repository": "https://github.com/capsoftware/cap",
+  "source_commit": "1b89588d682b88610aa8cc0055f41ca6ce0f2f41",
+  "source_license": "Recordings: CC0-1.0. The key-stroke frame offsets were derived from Cap's public input-sounds sample map; Cap source code is AGPL-3.0 and is not redistributed in this project.",
+  "sample_rate": 48000,
+  "categories": [
+    "letter",
+    "space",
+    "enter",
+    "backspace",
+    "modifier",
+    "mouse"
+  ],
+  "packs": {
+    "deep": {
+      "file": "deep.opus",
+      "frames": 92832,
+      "groups": {
+        "letter": [
+          [
+            960,
+            5856,
+            null,
+            null
+          ],
+          [
+            7776,
+            5712,
+            null,
+            null
+          ],
+          [
+            14448,
+            5520,
+            null,
+            null
+          ],
+          [
+            20928,
+            5856,
+            null,
+            null
+          ],
+          [
+            27744,
+            4368,
+            null,
+            null
+          ],
+          [
+            33072,
+            5184,
+            null,
+            null
+          ],
+          [
+            39216,
+            6720,
+            null,
+            null
+          ]
+        ],
+        "space": [
+          [
+            46896,
+            4800,
+            null,
+            null
+          ],
+          [
+            52656,
+            2256,
+            null,
+            null
+          ]
+        ],
+        "enter": [
+          [
+            55872,
+            5616,
+            null,
+            null
+          ],
+          [
+            62448,
+            5472,
+            null,
+            null
+          ]
+        ],
+        "backspace": [
+          [
+            68880,
+            5616,
+            null,
+            null
+          ],
+          [
+            75456,
+            5472,
+            null,
+            null
+          ]
+        ],
+        "modifier": [
+          [
+            81888,
+            4368,
+            null,
+            null
+          ],
+          [
+            87216,
+            3696,
+            null,
+            null
+          ]
+        ],
+        "mouse": []
+      }
+    },
+    "laptop": {
+      "file": "laptop.opus",
+      "frames": 177504,
+      "groups": {
+        "letter": [
+          [
+            960,
+            3312,
+            5232,
+            10848
+          ],
+          [
+            17040,
+            2448,
+            20448,
+            11472
+          ],
+          [
+            32880,
+            2016,
+            35856,
+            7728
+          ],
+          [
+            44544,
+            2928,
+            48432,
+            9648
+          ],
+          [
+            59040,
+            3600,
+            63600,
+            7152
+          ]
+        ],
+        "space": [
+          [
+            71712,
+            3024,
+            75696,
+            12720
+          ],
+          [
+            89376,
+            2784,
+            93120,
+            11664
+          ]
+        ],
+        "enter": [
+          [
+            105744,
+            2976,
+            109680,
+            10224
+          ],
+          [
+            120864,
+            1968,
+            123792,
+            10176
+          ]
+        ],
+        "backspace": [
+          [
+            134928,
+            3216,
+            139104,
+            7824
+          ],
+          [
+            147888,
+            3696,
+            152544,
+            10464
+          ]
+        ],
+        "modifier": [
+          [
+            163968,
+            2928,
+            167856,
+            7728
+          ]
+        ],
+        "mouse": []
+      }
+    },
+    "typewriter": {
+      "file": "typewriter.opus",
+      "frames": 199872,
+      "groups": {
+        "letter": [
+          [
+            960,
+            8640,
+            10560,
+            10560
+          ],
+          [
+            22080,
+            7056,
+            30096,
+            13920
+          ],
+          [
+            44976,
+            8112,
+            54048,
+            10896
+          ],
+          [
+            65904,
+            7440,
+            74304,
+            12048
+          ]
+        ],
+        "space": [
+          [
+            87312,
+            2352,
+            90624,
+            18912
+          ]
+        ],
+        "enter": [
+          [
+            110496,
+            35472,
+            146928,
+            26784
+          ]
+        ],
+        "backspace": [
+          [
+            174672,
+            8112,
+            183744,
+            14208
+          ]
+        ],
+        "modifier": [],
+        "mouse": []
+      }
+    }
+  }
+}
